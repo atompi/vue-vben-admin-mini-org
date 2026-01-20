@@ -5,9 +5,7 @@ import { computed, ref, watch } from 'vue';
 import { useRouter } from 'vue-router';
 
 import { AuthenticationLoginExpiredModal } from '@vben/common-ui';
-import { VBEN_DOC_URL, VBEN_GITHUB_URL } from '@vben/constants';
 import { useWatermark } from '@vben/hooks';
-import { BookOpenText, CircleHelp, SvgGithubIcon } from '@vben/icons';
 import {
   BasicLayout,
   LockScreen,
@@ -16,7 +14,6 @@ import {
 } from '@vben/layouts';
 import { preferences } from '@vben/preferences';
 import { useAccessStore, useUserStore } from '@vben/stores';
-import { openWindow } from '@vben/utils';
 
 import { $t } from '#/locales';
 import { useAuthStore } from '#/store';
@@ -26,7 +23,7 @@ const notifications = ref<NotificationItem[]>([
   {
     id: 1,
     avatar: 'https://avatar.vercel.sh/vercel.svg?text=VB',
-    date: '3小时前',
+    date: '3 小时前',
     isRead: true,
     message: '描述信息描述信息描述信息',
     title: '收到了 14 份新周报',
@@ -50,7 +47,7 @@ const notifications = ref<NotificationItem[]>([
   {
     id: 4,
     avatar: 'https://avatar.vercel.sh/satori',
-    date: '1天前',
+    date: '1 天前',
     isRead: false,
     message: '描述信息描述信息描述信息',
     title: '代办提醒',
@@ -58,16 +55,16 @@ const notifications = ref<NotificationItem[]>([
   {
     id: 5,
     avatar: 'https://avatar.vercel.sh/satori',
-    date: '1天前',
+    date: '1 天前',
     isRead: false,
     message: '描述信息描述信息描述信息',
-    title: '跳转Workspace示例',
+    title: '跳转 Workspace 示例',
     link: '/workspace',
   },
   {
     id: 6,
     avatar: 'https://avatar.vercel.sh/satori',
-    date: '1天前',
+    date: '1 天前',
     isRead: false,
     message: '描述信息描述信息描述信息',
     title: '跳转外部链接示例',
@@ -91,33 +88,6 @@ const menus = computed(() => [
     },
     icon: 'lucide:user',
     text: $t('page.auth.profile'),
-  },
-  {
-    handler: () => {
-      openWindow(VBEN_DOC_URL, {
-        target: '_blank',
-      });
-    },
-    icon: BookOpenText,
-    text: $t('ui.widgets.document'),
-  },
-  {
-    handler: () => {
-      openWindow(VBEN_GITHUB_URL, {
-        target: '_blank',
-      });
-    },
-    icon: SvgGithubIcon,
-    text: 'GitHub',
-  },
-  {
-    handler: () => {
-      openWindow(`${VBEN_GITHUB_URL}/issues`, {
-        target: '_blank',
-      });
-    },
-    icon: CircleHelp,
-    text: $t('ui.widgets.qa'),
   },
 ]);
 

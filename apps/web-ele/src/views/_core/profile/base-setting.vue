@@ -49,7 +49,11 @@ const formSchema = computed((): VbenFormSchema[] => {
     },
     {
       fieldName: 'introduction',
-      component: 'Textarea',
+      component: 'Input',
+      formItemClass: 'items-baseline',
+      componentProps: {
+        type: 'textarea',
+      },
       label: '个人简介',
     },
   ];
