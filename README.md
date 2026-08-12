@@ -1,3 +1,5 @@
+
+
 <div align="center">
   <a href="https://github.com/anncwb/vue-vben-admin">
     <img alt="VbenAdmin Logo" width="215" src="https://unpkg.com/@vbenjs/static-source@0.1.7/source/logo-v1.webp">
@@ -53,6 +55,8 @@ Open the project in Gitpod (free online dev environment for GitHub) and start co
 [Document](https://doc.vben.pro/)
 
 ## Install and Use
+
+> **Requirements**: This project requires **Node.js >= 20.12.0** and **pnpm >= 10.0.0**.
 
 1. Get the project code
 
